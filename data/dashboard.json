@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:34:00.438704+00:00",
+  "generated_at": "2026-12-04T15:24:48.267105+00:00",
   "methodology": {
     "primary_metric": "Ritardo accumulato sul tratto",
     "formula_morning": "ritardo Repubblica - ritardo Melzo",
@@ -7437,6 +7437,25 @@
       "data_quality": "cancelled",
       "origin_observed_at": "2026-12-04T08:16:22.604408+01:00",
       "destination_observed_at": "2026-12-04T08:46:23.624029+01:00"
+    },
+    {
+      "service_date": "2026-12-04",
+      "slot_id": "PM_S5_1758",
+      "train": "24561",
+      "line": "S5",
+      "direction": "evening",
+      "origin": "Milano Repubblica",
+      "destination": "Melzo",
+      "origin_scheduled_time": "17:58",
+      "destination_scheduled_time": "18:29",
+      "origin_delay": null,
+      "destination_delay": null,
+      "segment_delay": null,
+      "arrival_lateness": null,
+      "cancelled": false,
+      "data_quality": "pending",
+      "origin_observed_at": "",
+      "destination_observed_at": ""
     }
   ]
 }
