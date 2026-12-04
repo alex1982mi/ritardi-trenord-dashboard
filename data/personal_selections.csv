@@ -126,3 +126,4 @@ service_date,direction,selection,updated_at
 "2026-12-02","morning","AM_S6_0814","2026-12-02T06:46:40.970Z"
 "2026-12-03","evening","PM_S6_1813","2026-12-03T16:46:50.233Z"
 "2026-12-03","morning","NESSUN_TRENO","2026-12-03T06:30:54.760Z"
+"2026-12-04","morning","ASSENZA","2026-12-04T06:47:02.748Z"
