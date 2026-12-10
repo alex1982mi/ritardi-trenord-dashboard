@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:56:34.053134+00:00",
+  "generated_at": "2026-12-10T16:01:35.801665+00:00",
   "methodology": {
     "primary_metric": "Ritardo accumulato sul tratto",
     "formula_morning": "ritardo Repubblica - ritardo Melzo",
@@ -7829,13 +7829,13 @@
       "origin_scheduled_time": "08:29",
       "destination_scheduled_time": "09:00",
       "origin_delay": 10,
-      "destination_delay": null,
-      "segment_delay": null,
-      "arrival_lateness": null,
+      "destination_delay": 0,
+      "segment_delay": 0,
+      "arrival_lateness": 0,
       "cancelled": false,
-      "data_quality": "pending",
+      "data_quality": "complete",
       "origin_observed_at": "2026-12-10T08:41:20.424811+01:00",
-      "destination_observed_at": ""
+      "destination_observed_at": "2026-12-10T08:16:23.463732+01:00"
     },
     {
       "service_date": "2026-12-10",
@@ -7855,6 +7855,63 @@
       "data_quality": "complete",
       "origin_observed_at": "2026-12-10T08:16:23.463732+01:00",
       "destination_observed_at": "2026-12-10T08:46:23.147193+01:00"
+    },
+    {
+      "service_date": "2026-12-10",
+      "slot_id": "PM_S5_1758",
+      "train": "24561",
+      "line": "S5",
+      "direction": "evening",
+      "origin": "Milano Repubblica",
+      "destination": "Melzo",
+      "origin_scheduled_time": "17:58",
+      "destination_scheduled_time": "18:29",
+      "origin_delay": 0,
+      "destination_delay": null,
+      "segment_delay": null,
+      "arrival_lateness": null,
+      "cancelled": false,
+      "data_quality": "pending",
+      "origin_observed_at": "2026-12-10T17:01:24.746510+01:00",
+      "destination_observed_at": ""
+    },
+    {
+      "service_date": "2026-12-10",
+      "slot_id": "PM_S5_1828",
+      "train": "24563",
+      "line": "S5",
+      "direction": "evening",
+      "origin": "Milano Repubblica",
+      "destination": "Melzo",
+      "origin_scheduled_time": "18:28",
+      "destination_scheduled_time": "18:59",
+      "origin_delay": 0,
+      "destination_delay": null,
+      "segment_delay": null,
+      "arrival_lateness": null,
+      "cancelled": false,
+      "data_quality": "pending",
+      "origin_observed_at": "2026-12-10T17:01:24.746510+01:00",
+      "destination_observed_at": ""
+    },
+    {
+      "service_date": "2026-12-10",
+      "slot_id": "PM_S6_1813",
+      "train": "24691",
+      "line": "S6",
+      "direction": "evening",
+      "origin": "Milano Repubblica",
+      "destination": "Melzo",
+      "origin_scheduled_time": "18:13",
+      "destination_scheduled_time": "18:45",
+      "origin_delay": 0,
+      "destination_delay": null,
+      "segment_delay": null,
+      "arrival_lateness": null,
+      "cancelled": false,
+      "data_quality": "pending",
+      "origin_observed_at": "2026-12-10T17:01:24.746510+01:00",
+      "destination_observed_at": ""
     }
   ]
 }
