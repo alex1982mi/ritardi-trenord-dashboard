@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:15:17.006755+00:00",
+  "generated_at": "2026-12-10T06:02:00.198714+00:00",
   "methodology": {
     "primary_metric": "Ritardo accumulato sul tratto",
     "formula_morning": "ritardo Repubblica - ritardo Melzo",
@@ -7798,6 +7798,25 @@
       "data_quality": "complete",
       "origin_observed_at": "2026-12-09T18:21:20.883717+01:00",
       "destination_observed_at": "2026-12-09T18:51:22.499746+01:00"
+    },
+    {
+      "service_date": "2026-12-10",
+      "slot_id": "AM_S5_0759",
+      "train": "24522",
+      "line": "S5",
+      "direction": "morning",
+      "origin": "Melzo",
+      "destination": "Milano Repubblica",
+      "origin_scheduled_time": "07:59",
+      "destination_scheduled_time": "08:30",
+      "origin_delay": null,
+      "destination_delay": null,
+      "segment_delay": null,
+      "arrival_lateness": null,
+      "cancelled": false,
+      "data_quality": "pending",
+      "origin_observed_at": "",
+      "destination_observed_at": ""
     }
   ]
 }
