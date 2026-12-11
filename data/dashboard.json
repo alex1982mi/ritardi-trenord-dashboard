@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:16:40.815503+00:00",
+  "generated_at": "2026-12-11T06:21:35.224321+00:00",
   "methodology": {
     "primary_metric": "Ritardo accumulato sul tratto",
     "formula_morning": "ritardo Repubblica - ritardo Melzo",
@@ -7929,7 +7929,7 @@
       "arrival_lateness": null,
       "cancelled": false,
       "data_quality": "pending",
-      "origin_observed_at": "2026-12-11T07:16:28.168696+01:00",
+      "origin_observed_at": "2026-12-11T07:21:23.235701+01:00",
       "destination_observed_at": ""
     },
     {
@@ -7942,13 +7942,13 @@
       "destination": "Milano Repubblica",
       "origin_scheduled_time": "08:29",
       "destination_scheduled_time": "09:00",
-      "origin_delay": 0,
+      "origin_delay": null,
       "destination_delay": null,
       "segment_delay": null,
       "arrival_lateness": null,
-      "cancelled": false,
-      "data_quality": "pending",
-      "origin_observed_at": "2026-12-11T07:11:22.611100+01:00",
+      "cancelled": true,
+      "data_quality": "cancelled",
+      "origin_observed_at": "2026-12-11T07:21:23.235701+01:00",
       "destination_observed_at": ""
     },
     {
@@ -7967,7 +7967,7 @@
       "arrival_lateness": null,
       "cancelled": false,
       "data_quality": "pending",
-      "origin_observed_at": "2026-12-11T07:16:28.168696+01:00",
+      "origin_observed_at": "2026-12-11T07:21:23.235701+01:00",
       "destination_observed_at": ""
     }
   ]
