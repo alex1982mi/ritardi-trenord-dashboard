@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:16:31.037465+00:00",
+  "generated_at": "2026-12-14T08:21:38.045125+00:00",
   "methodology": {
     "primary_metric": "Ritardo accumulato sul tratto",
     "formula_morning": "ritardo Repubblica - ritardo Melzo",
