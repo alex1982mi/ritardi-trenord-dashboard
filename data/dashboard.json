@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:06:43.852037+00:00",
+  "generated_at": "2026-12-14T06:01:41.456934+00:00",
   "methodology": {
     "primary_metric": "Ritardo accumulato sul tratto",
     "formula_morning": "ritardo Repubblica - ritardo Melzo",
@@ -8026,6 +8026,63 @@
       "data_quality": "complete",
       "origin_observed_at": "2026-12-11T18:11:21.996351+01:00",
       "destination_observed_at": "2026-12-11T18:41:23.403409+01:00"
+    },
+    {
+      "service_date": "2026-12-14",
+      "slot_id": "AM_S5_0759",
+      "train": "24522",
+      "line": "S5",
+      "direction": "morning",
+      "origin": "Melzo",
+      "destination": "Milano Repubblica",
+      "origin_scheduled_time": "07:59",
+      "destination_scheduled_time": "08:30",
+      "origin_delay": 0,
+      "destination_delay": null,
+      "segment_delay": null,
+      "arrival_lateness": null,
+      "cancelled": false,
+      "data_quality": "pending",
+      "origin_observed_at": "2026-12-14T07:01:29.862261+01:00",
+      "destination_observed_at": ""
+    },
+    {
+      "service_date": "2026-12-14",
+      "slot_id": "AM_S5_0829",
+      "train": "24524",
+      "line": "S5",
+      "direction": "morning",
+      "origin": "Melzo",
+      "destination": "Milano Repubblica",
+      "origin_scheduled_time": "08:29",
+      "destination_scheduled_time": "09:00",
+      "origin_delay": 0,
+      "destination_delay": null,
+      "segment_delay": null,
+      "arrival_lateness": null,
+      "cancelled": false,
+      "data_quality": "pending",
+      "origin_observed_at": "2026-12-14T07:01:29.862261+01:00",
+      "destination_observed_at": ""
+    },
+    {
+      "service_date": "2026-12-14",
+      "slot_id": "AM_S6_0814",
+      "train": "24604",
+      "line": "S6",
+      "direction": "morning",
+      "origin": "Melzo",
+      "destination": "Milano Repubblica",
+      "origin_scheduled_time": "08:14",
+      "destination_scheduled_time": "08:46",
+      "origin_delay": 0,
+      "destination_delay": null,
+      "segment_delay": null,
+      "arrival_lateness": null,
+      "cancelled": false,
+      "data_quality": "pending",
+      "origin_observed_at": "2026-12-14T07:01:29.862261+01:00",
+      "destination_observed_at": ""
     }
   ]
 }
