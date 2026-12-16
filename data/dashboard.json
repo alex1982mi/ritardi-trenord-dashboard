@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:21:32.277854+00:00",
+  "generated_at": "2026-12-16T17:26:32.373003+00:00",
   "methodology": {
     "primary_metric": "Ritardo accumulato sul tratto",
     "formula_morning": "ritardo Repubblica - ritardo Melzo",
@@ -8347,7 +8347,7 @@
       "arrival_lateness": null,
       "cancelled": false,
       "data_quality": "pending",
-      "origin_observed_at": "2026-12-16T18:21:18.013809+01:00",
+      "origin_observed_at": "2026-12-16T18:26:22.147183+01:00",
       "destination_observed_at": ""
     },
     {
