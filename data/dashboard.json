@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:41:33.221560+00:00",
+  "generated_at": "2026-12-18T17:46:40.492521+00:00",
   "methodology": {
     "primary_metric": "Ritardo accumulato sul tratto",
     "formula_morning": "ritardo Repubblica - ritardo Melzo",
@@ -8587,15 +8587,15 @@
       "origin": "Milano Repubblica",
       "destination": "Melzo",
       "origin_scheduled_time": "18:13",
-      "destination_scheduled_time": "18:45",
+      "destination_scheduled_time": "18:44",
       "origin_delay": 25,
-      "destination_delay": null,
-      "segment_delay": null,
-      "arrival_lateness": null,
+      "destination_delay": 20,
+      "segment_delay": 0,
+      "arrival_lateness": 20,
       "cancelled": false,
-      "data_quality": "pending",
+      "data_quality": "complete",
       "origin_observed_at": "2026-12-18T18:31:24.297487+01:00",
-      "destination_observed_at": ""
+      "destination_observed_at": "2026-12-18T18:46:27.010540+01:00"
     }
   ]
 }
