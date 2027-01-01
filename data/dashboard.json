@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:56:29.795372+00:00",
+  "generated_at": "2027-01-01T14:43:13.393718+00:00",
   "methodology": {
     "primary_metric": "Ritardo accumulato sul tratto",
     "formula_morning": "ritardo Repubblica - ritardo Melzo",
@@ -9432,6 +9432,44 @@
       "data_quality": "complete",
       "origin_observed_at": "2027-01-01T08:26:20.692104+01:00",
       "destination_observed_at": "2027-01-01T09:01:18.496891+01:00"
+    },
+    {
+      "service_date": "2027-01-01",
+      "slot_id": "PM_S5_1758",
+      "train": "24561",
+      "line": "S5",
+      "direction": "evening",
+      "origin": "Milano Repubblica",
+      "destination": "Melzo",
+      "origin_scheduled_time": "17:58",
+      "destination_scheduled_time": "18:29",
+      "origin_delay": 0,
+      "destination_delay": null,
+      "segment_delay": null,
+      "arrival_lateness": null,
+      "cancelled": false,
+      "data_quality": "pending",
+      "origin_observed_at": "2027-01-01T15:43:01.990928+01:00",
+      "destination_observed_at": ""
+    },
+    {
+      "service_date": "2027-01-01",
+      "slot_id": "PM_S5_1828",
+      "train": "24563",
+      "line": "S5",
+      "direction": "evening",
+      "origin": "Milano Repubblica",
+      "destination": "Melzo",
+      "origin_scheduled_time": "18:28",
+      "destination_scheduled_time": "18:59",
+      "origin_delay": null,
+      "destination_delay": null,
+      "segment_delay": null,
+      "arrival_lateness": null,
+      "cancelled": false,
+      "data_quality": "pending",
+      "origin_observed_at": "",
+      "destination_observed_at": ""
     }
   ]
 }
